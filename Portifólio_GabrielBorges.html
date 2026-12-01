@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Costa Borges | Cientista Social e Analista de Dados</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#0B0F19',
+                        cream: '#F8F6F0',
+                        gold: '#D4AF37',
+                        goldLight: '#F3E5AB'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Custom Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .glow-text {
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .glass-card:hover {
+            border-color: rgba(212, 175, 55, 0.3);
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.05);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0B0F19;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-dark text-white font-sans antialiased overflow-x-hidden">
+
+<section class="min-h-screen relative flex items-center pt-20 pb-12 lg:pt-0" id="home">
+<div class="absolute top-1/4 left-1/4 w-96 h-96 bg-gold/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="container mx-auto px-6 lg:px-16 flex flex-col lg:flex-row items-center justify-between gap-12 z-10 reveal">
+<div class="lg:w-1/2 space-y-6">
+<p class="text-gold tracking-widest uppercase text-sm font-semibold mb-2">Cientista Social &amp; Analista de Dados</p>
+<h1 class="text-5xl lg:text-7xl font-serif text-white leading-tight">Gabriel <br><span class="text-gold italic glow-text">Costa Borges</span></h1>
+<p class="text-gray-400 text-lg max-w-lg leading-relaxed">Analiso dados para compreender a sociedade, a política e as dinâmicas da opinião pública, com formação e experiência também em educação inclusiva.</p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a href="#trajetoria" class="bg-gold text-dark font-medium px-8 py-3 rounded-full hover:bg-white transition duration-300">Conhecer trajetória</a>
+<a href="#contato" class="border border-gray-600 text-white font-medium px-8 py-3 rounded-full hover:border-gold hover:text-gold transition duration-300">Entrar em contato</a>
+</div></div>
+<div class="lg:w-1/2 grid grid-cols-2 gap-4 lg:grid-cols-3">
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center text-center space-y-3 transition duration-300"><i class="fa-solid fa-chart-column text-gold text-2xl"></i><h3 class="text-sm font-medium">Análise<br>de Dados</h3></div>
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center text-center space-y-3 transition duration-300"><i class="fa-solid fa-landmark text-gold text-2xl"></i><h3 class="text-sm font-medium">Opinião<br>Pública</h3></div>
+<div class="glass-card p-6 rounded-2xl flex flex-col items-center justify-center text-center space-y-3 transition duration-300 col-span-2 lg:col-span-1"><i class="fa-solid fa-users text-gold text-2xl"></i><h3 class="text-sm font-medium">Inclusão<br>Escolar</h3></div>
+</div></div>
+</section>
+
+<section class="bg-cream text-dark py-24" id="sobre">
+<div class="container mx-auto px-6 lg:px-16 flex flex-col lg:flex-row gap-16 reveal">
+<div class="lg:w-2/3">
+<p class="text-sm font-bold tracking-widest uppercase text-gray-500 mb-4">Sobre mim</p>
+<h2 class="text-4xl lg:text-5xl font-serif leading-tight mb-8">Cientista social formado pela <span class="text-gold">UESC</span>, com atuação em dados eleitorais e educação.</h2>
+<div class="space-y-4 text-gray-700 text-lg leading-relaxed mb-8">
+<p>Atuo em pesquisa de mercado e opinião pública e na análise qualitativa e quantitativa de dados: roteiros semiestruturados, grupos focais, social listening, monitoramento digital, Business Intelligence (BI) e relatórios estratégicos.</p>
+<p>Antes disso, atuei na Educação Básica (Ensino Fundamental, EJA, Educação Infantil e AEE), com práticas inclusivas e mediação da aprendizagem. Integro o grupo InsPol/UESC e me interesso por comportamento político, democracia, afetos na política, participação política, mídia e redes sociais.</p>
+</div>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-white rounded-full text-sm font-medium shadow-sm border border-gray-100">Pesquisa de mercado e opinião</span>
+<span class="px-4 py-2 bg-white rounded-full text-sm font-medium shadow-sm border border-gray-100">Social listening</span>
+<span class="px-4 py-2 bg-white rounded-full text-sm font-medium shadow-sm border border-gray-100">Business Intelligence</span>
+<span class="px-4 py-2 bg-white rounded-full text-sm font-medium shadow-sm border border-gray-100">Comportamento político</span>
+<span class="px-4 py-2 bg-white rounded-full text-sm font-medium shadow-sm border border-gray-100">Educação inclusiva</span>
+</div></div>
+<div class="lg:w-1/3 flex flex-col justify-center gap-4">
+<a href="https://lattes.cnpq.br/3122774065708189" target="_blank" rel="noopener" class="flex items-center gap-4 bg-white p-5 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition"><div class="w-12 h-12 bg-dark rounded-full flex items-center justify-center text-white shrink-0"><i class="fa-solid fa-link"></i></div><div><h4 class="font-bold text-dark">Currículo Lattes</h4><p class="text-sm text-gray-500">Produção acadêmica e formação</p></div></a>
+<a href="https://linktr.ee/gabrielc.borges" target="_blank" rel="noopener" class="flex items-center gap-4 bg-white p-5 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition"><div class="w-12 h-12 bg-dark rounded-full flex items-center justify-center text-white shrink-0"><i class="fa-solid fa-tree"></i></div><div><h4 class="font-bold text-dark">Linktree</h4><p class="text-sm text-gray-500">Todos os meus links profissionais</p></div></a>
+<a href="https://www.linkedin.com/in/gabrielcborges-csociais/" target="_blank" rel="noopener" class="flex items-center gap-4 bg-white p-5 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition"><div class="w-12 h-12 bg-[#0077b5] rounded-full flex items-center justify-center text-white shrink-0"><i class="fa-brands fa-linkedin-in"></i></div><div><h4 class="font-bold text-dark">LinkedIn</h4><p class="text-sm text-gray-500">Experiência e contato profissional</p></div></a>
+</div></div>
+<div class="container mx-auto px-6 lg:px-16 mt-20 grid grid-cols-1 md:grid-cols-3 gap-8 border-t border-gray-200 pt-12 reveal">
+<div><h3 class="text-4xl font-serif font-bold text-dark mb-2">1 ano</h3><p class="text-gray-500">Como analista de dados em pesquisa de mercado e opinião pública</p></div><div><h3 class="text-4xl font-serif font-bold text-dark mb-2">380h</h3><p class="text-gray-500">De formação complementar em educação e relações étnico-raciais</p></div><div><h3 class="text-4xl font-serif font-bold text-dark mb-2">2</h3><p class="text-gray-500">Formações: licenciatura concluída e especialização em andamento</p></div>
+</div>
+</section>
+
+<section class="py-24 relative" id="trajetoria">
+<div class="container mx-auto px-6 lg:px-16 reveal">
+<p class="text-gold tracking-widest uppercase text-sm font-semibold mb-4">Trajetória</p>
+<h2 class="text-3xl lg:text-5xl font-serif leading-tight mb-16 max-w-2xl">Formação dedicada à <span class="text-gold italic glow-text">compreensão do social.</span></h2>
+<div class="relative border-l border-gray-800 ml-3 md:ml-6 space-y-12 pb-12">
+<div class="relative pl-8 md:pl-12"><div class="absolute -left-[5px] top-1 w-3 h-3 bg-gold rounded-full shadow-[0_0_10px_rgba(212,175,55,0.8)]"></div><p class="text-gray-400 text-sm mb-2">2021 — 2025</p><h3 class="text-2xl font-serif text-white mb-2">Licenciatura em Ciências Sociais</h3><p class="text-gold text-sm mb-4">Universidade Estadual de Santa Cruz (UESC)</p><p class="text-gray-400 max-w-2xl">TCC: “Dos protestos à ruptura: a ascensão da extrema direita bolsonarista e uma democracia em transe no Brasil (2013–2022)”, orientado pela profa. Milene Peixoto Ávila.</p></div>
+<div class="relative pl-8 md:pl-12"><div class="absolute -left-[5px] top-1 w-3 h-3 bg-gold rounded-full shadow-[0_0_10px_rgba(212,175,55,0.8)]"></div><p class="text-gray-400 text-sm mb-2">2026 — 2027 (em andamento)</p><h3 class="text-2xl font-serif text-white mb-2">Especialização em Gênero, Raça e Etnia</h3><p class="text-gold text-sm mb-4">Universidade do Estado da Bahia (UNEB)</p><p class="text-gray-400 max-w-2xl">Pós-graduação lato sensu, com início em agosto de 2026.</p></div>
+</div></div>
+</section>
+
+<section class="bg-cream text-dark py-24" id="experiencia">
+<div class="container mx-auto px-6 lg:px-16 reveal">
+<p class="text-sm font-bold tracking-widest uppercase text-gray-500 mb-4">Experiência</p>
+<h2 class="text-3xl lg:text-5xl font-serif leading-tight mb-16">Atuação em dados, pesquisa<br>e educação inclusiva.</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+<div class="bg-gradient-to-br from-white to-goldLight/20 p-8 rounded-2xl shadow-sm border border-gold/20"><p class="text-sm text-gray-500 mb-2">Jan — Dez 2026</p><h3 class="text-xl font-bold mb-1 text-dark">Analista de Dados (Pleno)</h3><p class="text-sm text-gold font-semibold mb-3">Instituto de Pesquisa IDEIA · Home Office · PJ</p><p class="text-gray-700">Pesquisas de mercado e opinião pública, do roteiro semiestruturado ao relatório estratégico, com coordenação de grupos focais. Social listening, monitoramento de redes e análise de dados em tempo real (BI) na plataforma V-tracker.</p></div>
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100"><p class="text-sm text-gray-400 mb-2">2025</p><h3 class="text-xl font-bold mb-1">Bolsista Extensionista</h3><p class="text-sm text-gold font-semibold mb-3">InsPol/UESC</p><p class="text-gray-600">Bolsista do projeto de extensão “Educação e participação política entre jovens estudantes”, vinculado ao Grupo de Estudos e Pesquisa em Instituições Políticas.</p></div>
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100"><p class="text-sm text-gray-400 mb-2">Abr — Nov 2025</p><h3 class="text-xl font-bold mb-1">Atendente Terapêutico (AEE)</h3><p class="text-sm text-gold font-semibold mb-3">Colégio Nossa Senhora da Vitória, Ilhéus</p><p class="text-gray-600">Adaptação de materiais e intervenções pedagógicas com estudantes com TEA e deficiência intelectual.</p></div>
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100"><p class="text-sm text-gray-400 mb-2">Fev 2023 — Dez 2024</p><h3 class="text-xl font-bold mb-1">Professor de História e EJA</h3><p class="text-sm text-gold font-semibold mb-3">Prefeitura Municipal de Ubaitaba (BA)</p><p class="text-gray-600">Aulas de História nos anos finais e EJA (Etapas VI e VII, 2023), projetos de pesquisa, projetos interdisciplinares de Linguagens, eventos culturais e planejamento conforme BNCC e PPP.</p></div>
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100"><p class="text-sm text-gray-400 mb-2">2023</p><h3 class="text-xl font-bold mb-1">Professor dos Anos Iniciais</h3><p class="text-sm text-gold font-semibold mb-3">Escola João Pereira de Melo</p><p class="text-gray-600">Docência do 1º ao 3º ano do Ensino Fundamental.</p></div>
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100"><p class="text-sm text-gray-400 mb-2">2021 — 2024</p><h3 class="text-xl font-bold mb-1">Educação Infantil e Secretaria Escolar</h3><p class="text-sm text-gold font-semibold mb-3">Marilene Andrade Pires</p><p class="text-gray-600">Secretário escolar (abr/2021 a dez/2022): matrículas, históricos, atas, transferências e lançamentos no Censo Escolar. Depois, professor da Educação Infantil, turmas de 4 e 5 anos (2023–2024).</p></div>
+</div>
+<div class="bg-dark text-white rounded-3xl p-8 lg:p-12 shadow-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-gold/5 rounded-full blur-[80px]"></div>
+<p class="text-gold tracking-widest uppercase text-xs font-semibold mb-4">Destaque de atuação</p>
+<h3 class="text-2xl lg:text-3xl font-serif mb-4">Inclusão escolar de estudantes com <span class="text-gold italic">TEA e deficiência intelectual.</span></h3>
+<p class="text-gray-300 max-w-4xl leading-relaxed">Adaptei atividades e apostilas de todos os componentes curriculares, desenvolvi intervenções para alfabetização, foco atencional e percepção visual, e registrei diariamente o progresso dos estudantes, com relatórios semanais à gestão escolar e às famílias.</p>
+</div></div>
+</section>
+
+<section class="py-24 relative border-t border-white/5" id="producao">
+<div class="container mx-auto px-6 lg:px-16 reveal">
+<p class="text-gold tracking-widest uppercase text-sm font-semibold mb-4">Produção acadêmica</p>
+<h2 class="text-3xl lg:text-4xl font-serif mb-12">Trabalhos apresentados em <span class="text-gold italic glow-text">eventos e extensão.</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="glass-card p-8 rounded-2xl"><p class="text-gold text-xs mb-2">Setembro de 2026 · Apresentação de trabalho</p><h3 class="text-xl font-bold text-white mb-2">Entre o ressentimento e a redenção: o bolsonarismo como expressão afetiva da cultura política autoritária</h3><p class="text-gray-400 text-sm">VII Seminário Discente de Ciência Política (SDCP) 2026.</p></div>
+<div class="glass-card p-8 rounded-2xl"><p class="text-gold text-xs mb-2">2025 · Projeto de extensão (bolsista)</p><h3 class="text-xl font-bold text-white mb-2">Educação e participação política entre jovens estudantes</h3><p class="text-gray-400 text-sm">InsPol/UESC — Grupo de Estudos e Pesquisa em Instituições Políticas.</p></div>
+</div></div>
+</section>
+
+<section class="py-24 relative border-t border-white/5">
+<div class="container mx-auto px-6 lg:px-16 reveal">
+<p class="text-gold tracking-widest uppercase text-sm font-semibold mb-4">Conhecimentos</p>
+<h2 class="text-3xl lg:text-4xl font-serif mb-12">Formação complementar, <span class="text-gold italic glow-text">competências e idiomas.</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<div class="glass-card p-6 rounded-2xl"><p class="text-gold text-xs mb-2">2026</p><h3 class="font-bold text-white mb-1">Neurociência na Educação</h3><p class="text-gray-400 text-sm">IFB · 60h</p></div>
+<div class="glass-card p-6 rounded-2xl"><p class="text-gold text-xs mb-2">2025</p><h3 class="font-bold text-white mb-1">Metodologias Ativas e Tecnologias para a EJA</h3><p class="text-gray-400 text-sm">IFMG · 200h</p></div>
+<div class="glass-card p-6 rounded-2xl"><p class="text-gold text-xs mb-2">2025</p><h3 class="font-bold text-white mb-1">Docência e Gestão para a Educação das Relações Étnico-Raciais e Educação Escolar Quilombola</h3><p class="text-gray-400 text-sm">UFRB · 120h</p></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+<div class="glass-card p-8 rounded-2xl"><p class="text-gold text-xs mb-3">Competências</p><p class="text-gray-300">Pacote Office 365, Google Trends, Google Docs e as plataformas Stilingue e V-tracker. Social listening, Business Intelligence (BI), monitoramento de redes sociais e plataformas digitais, análise de tendências e comportamento digital, identificação de narrativas e percepções, análise e interpretação de dados e levantamento de informações em fontes públicas.</p></div>
+<div class="glass-card p-8 rounded-2xl"><p class="text-gold text-xs mb-3">Certificações</p><ul class="space-y-3 text-gray-300 text-sm"><li class="flex gap-3"><i class="fa-solid fa-certificate text-gold mt-1"></i><span>Stilingue by Blip para Iniciantes: Social Listening</span></li><li class="flex gap-3"><i class="fa-solid fa-certificate text-gold mt-1"></i><span>O papel da imprensa e dos comunicadores no enfrentamento da Violência Política contra Mulheres</span></li><li class="flex gap-3"><i class="fa-solid fa-certificate text-gold mt-1"></i><span>Certificado de Voluntariado</span></li></ul></div>
+</div>
+<h3 class="text-xl font-serif text-white mb-6">Idiomas</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2"><div class="flex justify-between text-sm"><span>Português</span><span class="text-gray-400">Nativo</span></div><div class="w-full bg-gray-800 rounded-full h-1.5"><div class="bg-gold h-1.5 rounded-full" style="width: 100%"></div></div></div>
+<div class="space-y-2"><div class="flex justify-between text-sm"><span>Espanhol</span><span class="text-gray-400">Intermediário</span></div><div class="w-full bg-gray-800 rounded-full h-1.5"><div class="bg-gold h-1.5 rounded-full" style="width: 55%"></div></div></div>
+</div></div>
+</section>
+
+<footer id="contato">
+<div class="bg-cream py-24 text-dark rounded-t-[3rem] -mt-6 relative z-20">
+<div class="container mx-auto px-6 lg:px-16 reveal">
+<h2 class="text-3xl lg:text-5xl font-serif leading-tight mb-12 max-w-2xl">Vamos conversar sobre <span class="italic">dados, pesquisa ou colaboração.</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<a href="https://lattes.cnpq.br/3122774065708189" target="_blank" rel="noopener" class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:-translate-y-1 transition duration-300"><i class="fa-solid fa-file-lines text-gold text-2xl mb-4"></i><h4 class="font-bold text-lg mb-1">Currículo Lattes</h4><p class="text-gray-500 text-sm">Acessar plataforma</p></a>
+<a href="https://www.linkedin.com/in/gabrielcborges-csociais/" target="_blank" rel="noopener" class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:-translate-y-1 transition duration-300"><i class="fa-brands fa-linkedin text-gold text-2xl mb-4"></i><h4 class="font-bold text-lg mb-1">LinkedIn</h4><p class="text-gray-500 text-sm">Conectar-se</p></a>
+<a href="mailto:gabrielborgespessoal2@gmail.com" class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:-translate-y-1 transition duration-300"><i class="fa-solid fa-envelope text-gold text-2xl mb-4"></i><h4 class="font-bold text-lg mb-1">E-mail</h4><p class="text-gray-500 text-sm break-all">gabrielborgespessoal2@gmail.com</p></a>
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100"><i class="fa-solid fa-location-dot text-gold text-2xl mb-4"></i><h4 class="font-bold text-lg mb-1">Localização</h4><p class="text-gray-500 text-sm">Ilhéus, Bahia, Brasil</p></div>
+</div></div></div>
+<div class="bg-dark py-8 text-center border-t border-white/5">
+<p class="text-gold font-serif text-lg mb-2">Gabriel Costa Borges</p>
+<p class="text-gray-500 text-sm">© 2026. Todos os direitos reservados. Cientista Social e Analista de Dados.</p>
+</div>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const reveals = document.querySelectorAll(".reveal");
+  const run = () => reveals.forEach(el => { if (el.getBoundingClientRect().top < window.innerHeight - 100) el.classList.add("active"); });
+  window.addEventListener("scroll", run); run();
+});
+</script>
+</body>
+</html>
